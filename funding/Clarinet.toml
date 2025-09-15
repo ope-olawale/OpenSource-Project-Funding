@@ -1,0 +1,11 @@
+[project]
+name = "funding"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.opensource]
+path = "contracts/opensource.clar"
+depends_on = []
